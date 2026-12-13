@@ -72,7 +72,7 @@ The Windows zip is also offered through winget (`StevenPickles.SpaceBadger`) and
 
 | Path | Contents |
 |---|---|
-| `packaging/winget/template/` | winget manifests (schema 1.10.0) with placeholders |
+| `packaging/winget/template/` | winget manifests (schema 1.28.0) with placeholders |
 | `packaging/winget/manifests/s/StevenPickles/SpaceBadger/<version>/` | Generated manifests, in the layout of `microsoft/winget-pkgs` |
 | `packaging/chocolatey/template/` | Chocolatey `.nuspec` and install script with placeholders; the package's source link (`packageSourceUrl`) points here |
 | `packaging/chocolatey/spacebadger/` | Generated package for the latest release; change the template, not this |
