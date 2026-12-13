@@ -103,8 +103,19 @@ jobs:
             "::warning::winget isn't available on this runner; skipping winget validate."
             exit 0
           }
-          winget validate --disable-interactivity --manifest $env:MANIFESTS
-          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          winget --version
+          $out = winget validate --disable-interactivity --manifest $env:MANIFESTS
+          $code = $LASTEXITCODE
+          $out
+          # A runner's winget can trail the schema the manifests use and
+          # then warns about their schema header; warnings are shown, not
+          # failed on.
+          if ($code -ne 0 -and ($out -match 'validation succeeded with warnings')) {
+            $out | Where-Object { $_ -match '^Manifest Warning' } |
+              ForEach-Object { "::warning::$_" }
+            exit 0
+          }
+          if ($code -ne 0) { exit $code }
 
       - uses: actions/upload-artifact@v7
         with:
