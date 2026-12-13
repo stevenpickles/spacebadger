@@ -4,6 +4,9 @@ All notable changes to SpaceBadger are listed here. Versions follow [semantic ve
 
 ## [Unreleased]
 
+### Documentation
+- A [privacy policy](PRIVACY.md) describes what SpaceBadger saves on your computer and for how long, and that it sends nothing over the network.
+
 ## [0.4.0] - 2026-11-20
 
 ### Git repositories
