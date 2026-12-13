@@ -150,6 +150,10 @@ Limitations:
 - A Git directory with `HEAD`, `objects`, and `refs` but an unreadable `config` counts as a Git directory, not a bare repository. Submodules whose Git directory isn't under `.git/modules` show as repositories with a separate Git directory.
 - Comparisons with earlier scans don't record Git data.
 
+## Privacy
+
+SpaceBadger collects no telemetry and sends nothing over the network. Scan snapshots and display preferences stay in its local data folder; see the [privacy policy](PRIVACY.md) for what they hold, how long they're kept, and how to delete them.
+
 ## License
 
 MIT; see [`LICENSE`](LICENSE). Release downloads include the licenses of bundled third-party code in `THIRD-PARTY-LICENSES.html`.
